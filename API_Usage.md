@@ -8,7 +8,7 @@ The FDC API stores relevant caloric, macro-nutrient and descriptive data about a
 
 `curl https://api.nal.usda.gov/fdc/v1/food/######?api_key=DEMO_KEY`
 
-(######) to be replaced with the FDC ID of the food in question
+(`######`) to be replaced with the FDC ID of the food in question
 
 ### Barcode known:
 
