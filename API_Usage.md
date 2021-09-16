@@ -12,6 +12,6 @@ The FDC API stores relevant caloric, macro-nutrient and descriptive data about a
 
 ### Barcode known:
 
-`curl -XPOST -H "Content-Type:application/json" -d '{"query":"_BARCODE HERE_"}' https://api.nal.usda.gov/fdc/v1/foods/search?api_key=DEMO_KEY`
+`curl -XPOST -H "Content-Type:application/json" -d '{"query":"BARCODE HERE"}' https://api.nal.usda.gov/fdc/v1/foods/search?api_key=DEMO_KEY`
 
-(BARCODE HERE) to be replaced with the barcode string of the food in question
+(`BARCODE HERE`) to be replaced with the barcode string of the food in question
